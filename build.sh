@@ -3,7 +3,7 @@ set -e
 
 IMGTOOL_URL="https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage"
 IMGTOOL="aitool"
-TAG="2026.1.0"
+TAG="2027.0.0"
 SCILAB_TAR="scilab-${TAG}.bin.x86_64-linux-gnu.tar.xz"
 SCILAB_URL="https://www.scilab.org/download/${TAG}/${SCILAB_TAR}"
 APPDIR="Scilab.AppDir"
