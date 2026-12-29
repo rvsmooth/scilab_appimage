@@ -28,7 +28,9 @@ export JAVA_HOME="${HERE}/usr/thirdparty/java"
 export PATH="${JAVA_HOME}/bin:${PATH}"
 
 export LD_LIBRARY_PATH="${HERE}/usr/lib/scilab:${HERE}/usr/lib/thirdparty:${HERE}/usr/lib/thirdparty/redist:${LD_LIBRARY_PATH}"
-
+export GDK_BACKEND=x11
+export QT_QPA_PLATFORM=xcb
+export _JAVA_AWT_WM_NONREPARENTING=1
 # Execute Scilab
 exec "${HERE}/usr/bin/scilab" "$@"
 
