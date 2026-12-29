@@ -29,8 +29,6 @@ export PATH="${JAVA_HOME}/bin:${PATH}"
 
 export LD_LIBRARY_PATH="${HERE}/usr/lib/scilab:${HERE}/usr/lib/thirdparty:${HERE}/usr/lib/thirdparty/redist:${LD_LIBRARY_PATH}"
 
-export GTK_THEME=Adwaita:light
-
 # Execute Scilab
 exec "${HERE}/usr/bin/scilab" "$@"
 
